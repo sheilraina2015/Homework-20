@@ -1,0 +1,1 @@
+print('i am sorry but i do not know what sin cos tan or trigonometry is')
